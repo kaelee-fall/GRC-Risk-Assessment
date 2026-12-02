@@ -29,9 +29,7 @@ Northwind Cloud Analytics is a 60-person B2B SaaS startup that hosts customer an
 
 ## What I learned
 
-- How to turn a business question ("are we ready for SOC 2?") into a scored, prioritized risk list.
-- How the same control can satisfy multiple frameworks, which avoids duplicated work.
-- Why policies need owners, review dates and enforcement language to be auditable.
+The biggest thing I took from this project is how much GRC comes down to documentation and evidence. A control only counts if you can prove it exists, so I focused on writing things down clearly. I also learned that one control, like MFA, can satisfy several frameworks at once, so mapping NIST CSF to SOC 2 side by side saved a lot of duplicate work. The risk scoring taught me that part of the job is judgment, and being able to explain why you rated something the way you did matters as much as the number.
 
 ## Tools
 
