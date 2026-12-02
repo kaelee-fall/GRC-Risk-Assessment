@@ -1,5 +1,7 @@
 # GRC Project: Risk Assessment & Control Mapping (NIST CSF 2.0 / SOC 2)
 
+**Live demo:** https://kaelee-security-demo.streamlit.app
+
 A hands-on governance, risk and compliance (GRC) project built around a **fictional** company. It shows how I identify and score risks, map security controls to recognized frameworks, find gaps, and write policy.
 
 > **Note:** Northwind Cloud Analytics, Inc. is a made-up company used for learning and portfolio purposes. No real organization, client or confidential information is used. This is not legal or audit advice.
