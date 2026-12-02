@@ -78,4 +78,4 @@ Violations may result in access revocation and disciplinary action, up to and in
 
 | Version | Date | Author | Change |
 |---|---|---|---|
-| 1.0 | December 2026 | [Your name] | Initial draft |
+| 1.0 | December 2026 | Kaelee Fall | Initial draft |
