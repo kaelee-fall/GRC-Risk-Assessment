@@ -8,7 +8,7 @@ A hands-on governance, risk and compliance (GRC) project built around a **fictio
 
 ## Scenario
 
-Northwind Cloud Analytics is a 60-person B2B SaaS startup that hosts customer analytics data in AWS. Enterprise prospects are now asking for a **SOC 2 Type II** report, and leadership wants to know where the company stands and what to fix first.
+Northwind Cloud Analytics is a 60 person B2B SaaS startup that hosts customer analytics data in AWS. Enterprise prospects are now asking for a **SOC 2 Type II** report, and leadership wants to know where the company stands and what to fix first.
 
 ## What's in this repo
 
